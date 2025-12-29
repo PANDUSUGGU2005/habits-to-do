@@ -1,0 +1,16 @@
+# Netlify configuration for a static site
+[build]
+  publish = "."
+  command = ""
+
+# Optional headers
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Redirect root to index.html (SPA-style safety though we are static)
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200

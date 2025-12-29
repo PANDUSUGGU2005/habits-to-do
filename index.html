@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Habits & Weekly Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Habits & Weekly Planner</h1>
+    <p class="tagline">Track your daily progress and see your weekly performance at a glance.</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <form id="addTaskForm" class="add-task">
+        <input type="text" id="taskName" placeholder="Add a new habit/task (e.g., Exercise)" required />
+        <button type="submit" class="btn primary">Add Task</button>
+        <button type="button" id="clearAll" class="btn danger" title="Clear all data">Clear All</button>
+      </form>
+    </section>
+
+    <section class="table-card">
+      <div class="table-header">
+        <h2>Weekly To-Do Planner</h2>
+      </div>
+      <div class="table-wrapper">
+        <table id="plannerTable">
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Monday</th>
+              <th>Tuesday</th>
+              <th>Wednesday</th>
+              <th>Thursday</th>
+              <th>Friday</th>
+              <th>Saturday</th>
+              <th>Sunday</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="plannerBody">
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="chart-card">
+      <h2>Daily Completion Percentage</h2>
+      <div class="chart-wrap">
+        <canvas id="progressChart" height="160"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <span>Made with ❤ to build better habits</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
